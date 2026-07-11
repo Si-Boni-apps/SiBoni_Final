@@ -1,0 +1,29 @@
+﻿# Chain of Truth â€” Prompts untuk AI Coding Assistant
+# Project: Sahabat Boni (Flutter)
+#
+# Mengikuti prinsip Chain of Truth: prompt HANYA berisi instruksi eksekusi.
+# Seluruh requirement, business rule, dan logika sistem HARUS diambil dari
+# file-file di folder docs/ ini â€” bukan dijelaskan ulang di dalam prompt.
+
+## Prompt 1 â€” Setup Proyek
+Create a blank starter app using latest Flutter (Dart 3.x) in the project root,
+with Provider package configured for state management (MVVM architecture).
+
+## Prompt 2 â€” Struktur Halaman & Navigasi
+Based on @docs/design_system.md and @docs/information_architecture.md,
+create the application's screens and route structure under lib/screens/,
+following the route map exactly as defined (no additional or renamed routes).
+
+## Prompt 3 â€” Implementasi Fungsional
+Implement the application's functionality in detail based on
+docs/user_flows/* and docs/system_logics/*, using local storage
+(SQLite/Hive/Isar) as defined in docs/srs.md and docs/data_model.md.
+Do not introduce any cloud backend (e.g. Supabase, Firebase) â€” this
+project is strictly offline/local per srs.md Â§3.1.
+
+# Catatan:
+# Prompt di atas sengaja tidak memuat spesifikasi fitur, business rule,
+# atau aturan validasi â€” semua itu sudah didefinisikan di dalam docs/.
+# Jika AI assistant menghasilkan implementasi yang menyimpang dari docs/,
+# perbaikan dilakukan dengan MENGUBAH DOKUMEN SoT terkait, bukan menambah
+# instruksi ad-hoc di prompt.

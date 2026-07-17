@@ -1,0 +1,2 @@
+-dontwarn io.flutter.plugins.camerax.CameraXLibraryPigeonInstanceManager
+-dontwarn io.flutter.plugins.camerax.CameraXLibraryPigeonProxyApiRegistrar

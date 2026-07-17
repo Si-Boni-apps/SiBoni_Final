@@ -54,3 +54,23 @@ assets/
 | Camera | `camera` |
 | Penyimpanan | `shared_preferences`, `path_provider` |
 | Export Laporan | `excel` |
+
+## URL Repository
+
+[https://github.com/Si-Boni-apps/SiBoni_Final.git](https://github.com/Si-Boni-apps/SiBoni_Final.git)
+
+## URL Deployment
+
+APK rilis tersedia di **GitHub Releases**:  
+[https://github.com/Si-Boni-apps/SiBoni_Final/releases](https://github.com/Si-Boni-apps/SiBoni_Final/releases)
+
+## Cara Menjalankan
+
+```bash
+git clone https://github.com/Si-Boni-apps/SiBoni_Final.git
+cd SiBoni_Final
+flutter pub get
+flutter run
+```
+
+> **Catatan**: Aplikasi hanya dapat dijalankan di perangkat Android (fisik atau emulator) karena menggunakan kamera, ML Kit, dan database lokal.
